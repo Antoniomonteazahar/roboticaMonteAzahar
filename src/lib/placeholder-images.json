@@ -1,10 +1,11 @@
+
 {
   "placeholderImages": [
     {
       "id": "mtiny",
-      "description": "Niños jugando con un robot mTiny en el Colegio MonteAzahar.",
-      "imageUrl": "https://storage.googleapis.com/project-mgmt-staging-images/community/5b018590-c035-4927-b5b0-c08f4c424a74.png",
-      "imageHint": "kids classroom"
+      "description": "Un robot mTiny con forma de panda.",
+      "imageUrl": "https://www.makeblock.com/cdn/shop/products/P1030007_1_1800x.png?v=1680233491",
+      "imageHint": "panda robot"
     },
     {
       "id": "codey-rocky",
