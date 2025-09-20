@@ -3,9 +3,9 @@
   "placeholderImages": [
     {
       "id": "mtiny",
-      "description": "Un robot mTiny con forma de panda.",
-      "imageUrl": "https://www.makeblock.com/cdn/shop/products/P1030007_1_1800x.png?v=1680233491",
-      "imageHint": "panda robot"
+      "description": "Tres niños jugando con un robot mTiny en un aula.",
+      "imageUrl": "https://storage.googleapis.com/project-mgmt-staging-images/community/d576a917-0097-4284-883a-345330e71358.png",
+      "imageHint": "kids robot"
     },
     {
       "id": "codey-rocky",
