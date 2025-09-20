@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "mtiny",
+      "description": "A mTiny robot on a colorful map.",
+      "imageUrl": "https://picsum.photos/seed/mtiny/600/400",
+      "imageHint": "robot education"
+    },
+    {
+      "id": "codey-rocky",
+      "description": "A Codey Rocky robot with its screen lit up.",
+      "imageUrl": "https://picsum.photos/seed/codey/600/400",
+      "imageHint": "robot programming"
+    },
+    {
+      "id": "lego-spike",
+      "description": "A colorful robot built with Lego Spike Prime bricks.",
+      "imageUrl": "https://picsum.photos/seed/lego/600/400",
+      "imageHint": "lego robot"
+    }
+  ]
 }
