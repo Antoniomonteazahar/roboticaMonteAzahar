@@ -3,20 +3,20 @@
   "placeholderImages": [
     {
       "id": "mtiny",
-      "description": "Tres niños jugando con un robot mTiny en un aula.",
-      "imageUrl": "https://storage.googleapis.com/project-mgmt-staging-images/community/5b018590-c035-4927-b5b0-c08f4c424a74.png",
-      "imageHint": "kids robot"
+      "description": "Niños aprendiendo robótica en un aula colorida.",
+      "imageUrl": "https://picsum.photos/seed/robotics1/600/400",
+      "imageHint": "kids classroom"
     },
     {
       "id": "codey-rocky",
-      "description": "Un robot Codey Rocky con la pantalla encendida.",
-      "imageUrl": "https://www.makeblock.com/cdn/shop/files/P1030025-1_1800x.png?v=1680233488",
+      "description": "Un robot blanco sobre una mesa de trabajo con componentes electrónicos.",
+      "imageUrl": "https://picsum.photos/seed/robotics2/600/400",
       "imageHint": "white robot"
     },
     {
       "id": "lego-spike",
-      "description": "Un robot colorido construido con bloques de Lego Spike Prime.",
-      "imageUrl": "https://education.lego.com/v3/assets/blt293eea5857d33232/blt4f128711311d431a/63160a22557d6b1076041a31/45678-spike-prime-set-product-lifestyle-1.webp?width=600&height=400&fit=crop",
+      "description": "Un robot colorido construido con bloques de construcción y sensores.",
+      "imageUrl": "https://picsum.photos/seed/robotics3/600/400",
       "imageHint": "lego robot"
     }
   ]
