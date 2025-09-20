@@ -3,19 +3,19 @@
     {
       "id": "mtiny",
       "description": "Un robot mTiny sobre un mapa colorido.",
-      "imageUrl": "https://images.unsplash.com/photo-1531346974251-1a8a2c160c18?q=80&w=600&h=400&auto=format&fit=crop",
-      "imageHint": "small robot"
+      "imageUrl": "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?q=80&w=600&h=400&auto=format&fit=crop",
+      "imageHint": "cute robot"
     },
     {
       "id": "codey-rocky",
       "description": "Un robot Codey Rocky con la pantalla encendida.",
-      "imageUrl": "https://images.unsplash.com/photo-1616098099868-e04a4731b8d2?q=80&w=600&h=400&auto=format&fit=crop",
-      "imageHint": "panda robot"
+      "imageUrl": "https://images.unsplash.com/photo-1589254065878-42c9da997008?q=80&w=600&h=400&auto=format&fit=crop",
+      "imageHint": "white robot"
     },
     {
       "id": "lego-spike",
       "description": "Un robot colorido construido con bloques de Lego Spike Prime.",
-      "imageUrl": "https://images.unsplash.com/photo-1608222351213-82b3281135d2?q=80&w=600&h=400&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1678235288894-0373a69c67ea?q=80&w=600&h=400&auto=format&fit=crop",
       "imageHint": "lego robot"
     }
   ]
