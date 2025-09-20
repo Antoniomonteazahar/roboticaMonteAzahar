@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "mtiny",
-      "description": "Un robot mTiny con forma de panda.",
+      "description": "Niños jugando con un robot mTiny en el Colegio MonteAzahar.",
       "imageUrl": "https://storage.googleapis.com/project-mgmt-staging-images/community/5b018590-c035-4927-b5b0-c08f4c424a74.png",
-      "imageHint": "panda robot"
+      "imageHint": "kids classroom"
     },
     {
       "id": "codey-rocky",
