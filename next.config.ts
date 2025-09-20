@@ -29,20 +29,26 @@ const nextConfig: NextConfig = {
         pathname: '/**',
       },
       {
-        protocol: 'https',
-        hostname: 'www.makeblock.com',
+        protocol: 'https'
+        ,
+        hostname: 'www.makeblock.com'
+        ,
         port: '',
         pathname: '/**',
       },
       {
-        protocol: 'https',
-        hostname: 'education.lego.com',
+        protocol: 'https'
+        ,
+        hostname: 'education.lego.com'
+        ,
         port: '',
         pathname: '/**',
       },
       {
-        protocol: 'https',
-        hostname: 'storage.googleapis.com',
+        protocol: 'https'
+        ,
+        hostname: 'storage.googleapis.com'
+        ,
         port: '',
         pathname: '/**',
       },
