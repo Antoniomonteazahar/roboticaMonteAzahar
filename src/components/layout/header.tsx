@@ -12,7 +12,7 @@ import {
 import { useState } from 'react';
 
 const navLinks = [
-  { href: '/', label: 'Dashboard' },
+  { href: '/', label: 'Panel' },
   { href: '#', label: 'Mis Unidades' },
   { href: '#', label: 'Alumnos' },
   { href: '#', label: 'Proyectos' },
@@ -51,7 +51,7 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle Menu</span>
+                <span className="sr-only">Alternar menú</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="left">
