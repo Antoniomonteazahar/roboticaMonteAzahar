@@ -54,7 +54,6 @@ export default function Home() {
                       className="object-cover"
                     />
                   )}
-                  <div className="absolute inset-0 bg-black/20"></div>
                 </div>
                 <CardHeader>
                   <div className="flex items-start justify-between gap-4">
