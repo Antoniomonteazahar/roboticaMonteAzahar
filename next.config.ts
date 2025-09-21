@@ -23,7 +23,7 @@ const nextConfig: NextConfig = {
         pathname: '/**',
       },
       {
-        protocol: 'https_www',
+        protocol: 'https',
         hostname: 'picsum.photos',
         port: '',
         pathname: '/**',
