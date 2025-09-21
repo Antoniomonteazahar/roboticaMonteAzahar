@@ -9,23 +9,11 @@ const nextConfig: NextConfig = {
     ignoreDuringBuilds: true,
   },
   images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'picsum.photos',
-      },
-      {
-        protocol: 'https',
-        hostname: 'storage.googleapis.com',
-      },
-      {
-        protocol: 'https',
-        hostname: 'www.makeblock.com',
-      },
-      {
-        protocol: 'https',
-        hostname: 'education.lego.com',
-      },
+    domains: [
+      'picsum.photos',
+      'storage.googleapis.com',
+      'www.makeblock.com',
+      'education.lego.com',
     ],
   },
 };
